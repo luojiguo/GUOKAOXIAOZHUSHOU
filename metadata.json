@@ -1,0 +1,8 @@
+{
+  "name": "国考上岸助手 (Guokao Success Assistant)",
+  "description": "一个专门为国家公务员考试小白设计的智能化学习规划与指导平台，提供备考路线图、AI定制学习计划和板块深度解析。",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
